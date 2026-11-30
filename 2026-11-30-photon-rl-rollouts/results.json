@@ -1,0 +1,47 @@
+{
+  "lengths_stats": {
+    "mean": 260.8125,
+    "std": 73.29186099667147,
+    "n": 128
+  },
+  "results": {
+    "sequential_baseline": {
+      "time": 401.568,
+      "throughput_rollouts_s": 0.3187509388208229,
+      "tok_s": 83.09949946260707,
+      "speedup_vs_seq_base": 1.0
+    },
+    "cont_batch_baseline": {
+      "time": 23.4,
+      "throughput_rollouts_s": 5.47008547008547,
+      "tok_s": 1426.1538461538462,
+      "speedup_vs_seq_base": 17.16068376068376
+    },
+    "cont_batch_custom": {
+      "time": 10.528,
+      "throughput_rollouts_s": 12.158434650456688,
+      "tok_s": 3170.402736196319,
+      "speedup_vs_seq_base": 38.14209726443769
+    },
+    "seq_custom": {
+      "time": 233.912,
+      "throughput_rollouts_s": 0.5472160479141724,
+      "tok_s": 142.6664728624457,
+      "speedup_vs_seq_base": 1.7167481783722085
+    },
+    "cont_custom_spec": {
+      "time": 9.0112,
+      "throughput_rollouts_s": 14.204545454545455,
+      "tok_s": 3703.834560547764,
+      "speedup_vs_seq_base": 44.563210671165
+    }
+  },
+  "params": {
+    "BASE_TOKEN_TIME": 0.012,
+    "CUSTOM_TOKEN_TIME": 0.007,
+    "OVERHEAD_PER_BATCH": 0.008,
+    "CUSTOM_OVERHEAD": 0.002,
+    "MAX_BATCH": 32,
+    "SPEC_ACCEPT": 0.65
+  }
+}
