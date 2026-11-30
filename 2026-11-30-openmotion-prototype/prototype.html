@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OpenMotion-style Prototype</title>
+<script src="./vendor/gsap-3.14.2/dist/gsap.min.js"></script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#0a0a12; font-family: system-ui, -apple-system, sans-serif; }
+.scene { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; }
+.logo { font-size:120px; font-weight:800; color:#fff; letter-spacing:-0.04em; opacity:0; transform:scale(0.6); }
+.subtitle { font-size:48px; color:#a0a0ff; margin-top:20px; opacity:0; }
+.card { width:600px; height:360px; background:linear-gradient(135deg,#1a1a2e,#16213e); border-radius:24px; box-shadow:0 20px 60px rgba(0,0,0,0.5); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; opacity:0; transform:rotateY(90deg); }
+.card h2 { font-size:42px; margin-bottom:12px; }
+.card p { font-size:28px; color:#ccc; }
+.progress { position:absolute; bottom:40px; left:40px; right:40px; height:6px; background:#222; border-radius:3px; overflow:hidden; }
+.progress-bar { height:100%; width:0%; background:linear-gradient(90deg,#7c5cfc,#00d4ff); }
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="logo" id="logo">OpenMotion</div>
+</div>
+<div class="scene" style="flex-direction:column;">
+  <div class="subtitle" id="sub">Code video with HTML</div>
+</div>
+<div class="scene">
+  <div class="card" id="card">
+    <h2>Editable Project</h2>
+    <p>HTML · GSAP · Motion.md</p>
+  </div>
+</div>
+<div class="progress"><div class="progress-bar" id="bar"></div></div>
+<script>
+const tl = gsap.timeline({paused:true});
+tl.to("#logo", {opacity:1, scale:1, duration:0.8, ease:"back.out(1.7)"})
+  .to("#sub", {opacity:1, y:0, duration:0.6, ease:"power2.out"}, "-=0.3")
+  .to("#card", {opacity:1, rotateY:0, duration:0.9, ease:"power3.out"}, "+=0.2")
+  .to("#bar", {width:"100%", duration:1.5, ease:"none"}, 0)
+  .to({}, {duration:1.5}); // hold
+window.tl = tl;
+window.total = tl.duration();
+</script>
+</body>
+</html>
