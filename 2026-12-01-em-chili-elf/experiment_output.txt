@@ -1,0 +1,28 @@
+=== Generating synthetic ELF files ===
+Created: chili_em272.elf (e_machine=272), x86_64.elf, aarch64.elf
+
+=== Parsing with custom Python parser ===
+chili_em272.elf: e_machine = 272 → EM_CHILI (OpenAI Chili)
+x86_64.elf: e_machine = 62 → EM_62
+aarch64.elf: e_machine = 183 → EM_183
+
+=== System readelf (binutils) recognition ===
+chili_em272.elf: Machine:                           <unknown>: 0x110
+x86_64.elf: Machine:                           Advanced Micro Devices X86-64
+
+=== Benchmark: custom parser vs repeated parsing ===
+Custom parser average time per file (5k iterations × 3 files): 0.5205 ms
+
+=== Hex dump of EM_CHILI ELF header (first 64 bytes) ===
+0000: 7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00
+0010: 02 00 10 01 01 00 00 00 00 00 40 00 00 00 00 00
+0020: 40 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0030: 00 00 00 00 40 00 38 00 01 00 00 00 00 00 00 00
+
+e_machine at offset 18-19: 1001 = 272 (little-endian)
+
+=== Summary ===
+- EM_CHILI = 272 is assigned to OpenAI Chili architecture
+- Current system readelf does not map 272 to a name (shows raw number or <unknown>)
+- Custom parser correctly identifies it in ~0.521 ms per file
+- Synthetic binaries generated for testing detection pipelines
