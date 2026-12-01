@@ -1,6 +1,0 @@
-{
-  "count": 397,
-  "parts": 8,
-  "source": "twitter-archive-2026-11-20",
-  "note": "Concatenate all liked_ids_part_*.json ids in order"
-}
