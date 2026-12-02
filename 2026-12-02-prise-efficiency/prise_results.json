@@ -1,0 +1,10 @@
+{
+  "n_updates": 300,
+  "avg_vt_bytes": 2591.8233333333333,
+  "avg_struct_bytes": 1902.3333333333333,
+  "avg_vt_time_us": 112.12994333315389,
+  "avg_struct_time_us": 2985.8688866664806,
+  "total_vt_bytes": 777547,
+  "total_struct_bytes": 570700,
+  "ratio_bytes": 1.3624443665673733
+}
