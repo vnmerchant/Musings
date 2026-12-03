@@ -1,0 +1,32 @@
+{
+  "full_repo_files": 6,
+  "full_repo_tokens": 169,
+  "dep_only_files": 4,
+  "dep_only_tokens": 143,
+  "filtered_files": [
+    "main.py",
+    "models.py",
+    "utils.py"
+  ],
+  "filtered_tokens": 131,
+  "reduction_vs_full": 0.225,
+  "reduction_vs_dep": 0.084,
+  "graph": {
+    "main.py": [
+      "models.py",
+      "utils.py",
+      "data_loader.py"
+    ],
+    "models.py": [
+      "utils.py"
+    ],
+    "utils.py": [],
+    "data_loader.py": []
+  },
+  "dep_files": [
+    "data_loader.py",
+    "main.py",
+    "models.py",
+    "utils.py"
+  ]
+}
