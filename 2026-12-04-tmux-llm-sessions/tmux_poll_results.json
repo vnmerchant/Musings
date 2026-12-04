@@ -1,0 +1,51 @@
+{
+  "session": "sim-build-42",
+  "log": "/workspace/artifacts/tmux_sim_logs/sim-build-42.log",
+  "checks": [
+    {
+      "poll": 1,
+      "elapsed_s": 3.0,
+      "status": "progress 2/20s"
+    },
+    {
+      "poll": 2,
+      "elapsed_s": 6.0,
+      "status": "progress 4/20s"
+    },
+    {
+      "poll": 3,
+      "elapsed_s": 9.0,
+      "status": "progress 8/20s"
+    },
+    {
+      "poll": 4,
+      "elapsed_s": 12.0,
+      "status": "progress 10/20s"
+    },
+    {
+      "poll": 5,
+      "elapsed_s": 15.0,
+      "status": "progress 14/20s"
+    },
+    {
+      "poll": 6,
+      "elapsed_s": 18.0,
+      "status": "progress 16/20s"
+    },
+    {
+      "poll": 7,
+      "elapsed_s": 21.0,
+      "status": "complete"
+    }
+  ],
+  "final_status": "complete",
+  "comparison": {
+    "plain_bg": "dies when parent terminal closes / SSH drops",
+    "tmux_session": "survives detach; agent can reattach or poll log"
+  },
+  "sources": [
+    "https://x.com/badlogicgames/status/1991455255653962034",
+    "https://tmux.app/doc/claude-code-tmux/",
+    "https://dev.to/nora_podium/claude-code-and-codex-in-tmux-how-to-keep-agents-running-after-you-close-the-laptop-and-when-tmux-1ki9"
+  ]
+}
