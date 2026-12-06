@@ -1,0 +1,42 @@
+{
+  "standard_final_loss": 2.535970518136364,
+  "vwn_final_loss": 2.7271960477266095,
+  "standard_losses_sample": [
+    2.7741,
+    2.7651,
+    2.7562,
+    2.746,
+    2.7346,
+    2.7245,
+    2.7129,
+    2.6995,
+    2.6874,
+    2.6705,
+    2.6541,
+    2.6329,
+    2.6113,
+    2.5924,
+    2.5602
+  ],
+  "vwn_losses_sample": [
+    2.7715,
+    2.7698,
+    2.7676,
+    2.7655,
+    2.7631,
+    2.7613,
+    2.7589,
+    2.7568,
+    2.7536,
+    2.751,
+    2.748,
+    2.7451,
+    2.7411,
+    2.736,
+    2.7318
+  ],
+  "backbone_width": 32,
+  "virtual_factor": 4,
+  "source_paper": "https://arxiv.org/abs/2511.11238",
+  "note": "Toy residual MLP next-token on synthetic modular sequences. VWN expands embedding width via mix-down/mix-up."
+}
