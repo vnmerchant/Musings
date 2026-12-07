@@ -1,0 +1,41 @@
+{
+  "cost_breakdown_us": {
+    "native_epoll": {
+      "user": 11.3,
+      "system": 26.2,
+      "total": 37.56
+    },
+    "kernel_owned": {
+      "user": 2.8,
+      "system": 35.2,
+      "total": 37.96
+    }
+  },
+  "llm_results": {
+    "throughput_tok_s": 11645,
+    "p99_kernel_ms": 3304,
+    "p99_native_ms": 3314,
+    "cpu_kernel_ms_per_req": 0.835,
+    "cpu_native_ms_per_req": 0.812
+  },
+  "capacity_effect": {
+    "slots_16_p99_ms": 3337,
+    "slots_32_p99_ms": 217,
+    "req_rate": 192
+  },
+  "simulated_latencies_ms": {
+    "8": 63926.0,
+    "16": 2006.0,
+    "32": 215.0,
+    "64": 215.0
+  },
+  "insights": [
+    "TCP/IP stack is the cost floor; relocating the loop moves user time to system time with ~1% total change.",
+    "Capacity (GPU slots) dominates tail latency more than transport placement.",
+    "TCP_NODELAY critical for small streamed replies (40ms gaps otherwise)."
+  ],
+  "sources": [
+    "https://eunomia.dev/blog/2026/10/17/bpf-gpu-server/",
+    "https://github.com/yunwei37/bpf-gpu-server"
+  ]
+}
