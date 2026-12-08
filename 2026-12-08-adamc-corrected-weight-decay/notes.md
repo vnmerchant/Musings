@@ -39,6 +39,37 @@ Results (T=2000 steps, lr_max=0.01, λ=0.1):
 
 Full JSON: see `results.json`. Code: `adamc_toy.py`.
 
+## Explainer Graphic (required for daily experiments)
+
+**Process note (added 2026-12-08):** Future daily liked-tweet experiments must include at least one explainer graphic that covers:
+1. Background / premise of the tweet
+2. The core issue or mechanism being discussed
+3. Key results or the proposed fix
+
+### Intended graphic for this experiment
+**Title:** AdamW Gradient Norm Spike — Weight Decay + Schedule Interaction
+
+**Layout (three horizontal panels):**
+
+**Top – Background**
+- Cosine LR schedule curve decaying over time
+- Weight decay arrow shrinking weights
+- Caption: “Effective decay per step = η_t × λ”
+- Short note: when the schedule lowers η it also weakens effective weight decay
+
+**Middle – The Issue**
+- Scale-invariant layer (weights vector + perpendicular gradient)
+- Equation: ||g|| ∝ 1/||w||
+- Equilibrium ratio: ||g|| / ||w|| ≈ √(2λ / η_t)
+- Arrow showing: as η decays → ratio rises → gradient norms spike late in training
+
+**Bottom – AdamC Fix + Results**
+- Side-by-side trajectories: AdamW (rising late) vs AdamC (flat)
+- Small results table: Final grad 1.48 → 1.22, Mean late 1.26 → 1.22
+- Fix statement: “Scale λ by η_t / η_max so the equilibrium stays constant”
+
+Style: clean flat scientific illustration, blue/orange accents, minimal text, readable at thumbnail size.
+
 ## Sources
 - Defazio, A. (2025). Why Gradients Rapidly Increase Near the End of Training. arXiv:2506.02285. https://arxiv.org/abs/2506.02285
 - Van Laarhoven, T. (2017). L2 Regularization versus Batch and Weight Normalization. arXiv:1706.05350.
