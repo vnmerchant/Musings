@@ -1,0 +1,19 @@
+{"seq": 0, "type": "goal", "payload": {"text": "Solve task X with tools"}, "timestamp": 1796787709.8762705}
+{"seq": 1, "type": "observe", "payload": {"text": "env_state_0"}, "timestamp": 1796787709.8762753}
+{"seq": 2, "type": "think", "payload": {"text": "plan_step_0 using tool_0"}, "timestamp": 1796787709.8762848}
+{"seq": 3, "type": "act", "payload": {"action": "call_tool_0"}, "timestamp": 1796787709.8762875}
+{"seq": 4, "type": "tool_result", "payload": {"result": "ok_0", "done": false}, "timestamp": 1796787709.8762891}
+{"seq": 5, "type": "observe", "payload": {"text": "env_state_1"}, "timestamp": 1796787709.8762903}
+{"seq": 6, "type": "think", "payload": {"text": "plan_step_1 using tool_2"}, "timestamp": 1796787709.8762925}
+{"seq": 7, "type": "act", "payload": {"action": "call_tool_1"}, "timestamp": 1796787709.876294}
+{"seq": 8, "type": "tool_result", "payload": {"result": "ok_1", "done": false}, "timestamp": 1796787709.8762949}
+{"seq": 9, "type": "observe", "payload": {"text": "env_state_2"}, "timestamp": 1796787709.876296}
+{"seq": 10, "type": "think", "payload": {"text": "plan_step_2 using tool_1"}, "timestamp": 1796787709.876298}
+{"seq": 11, "type": "act", "payload": {"action": "call_tool_1"}, "timestamp": 1796787709.8762996}
+{"seq": 12, "type": "tool_result", "payload": {"result": "ok_2", "done": false}, "timestamp": 1796787709.8763006}
+{"seq": 13, "type": "observe", "payload": {"text": "env_state_3"}, "timestamp": 1796787709.876332}
+{"seq": 14, "type": "think", "payload": {"text": "plan_step_3 using tool_0"}, "timestamp": 1796787709.8763356}
+{"seq": 15, "type": "act", "payload": {"action": "call_tool_0"}, "timestamp": 1796787709.8763385}
+{"seq": 16, "type": "tool_result", "payload": {"result": "ok_3", "done": false}, "timestamp": 1796787709.8763397}
+{"seq": 17, "type": "observe", "payload": {"text": "env_state_4"}, "timestamp": 1796787709.8763406}
+{"seq": 18, "type": "think", "payload": {"text": "plan_step_4 using tool_3"}, "timestamp": 1796787709.8763425}

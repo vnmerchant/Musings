@@ -1,0 +1,41 @@
+{
+  "log_events": 81,
+  "state_hash": "c3595c9da966574c",
+  "completed": true,
+  "n_actions": 20,
+  "benchmark": [
+    {
+      "events": 101,
+      "time_ms": 0.032
+    },
+    {
+      "events": 349,
+      "time_ms": 0.087
+    },
+    {
+      "events": 601,
+      "time_ms": 0.13
+    },
+    {
+      "events": 849,
+      "time_ms": 0.187
+    },
+    {
+      "events": 1101,
+      "time_ms": 0.239
+    },
+    {
+      "events": 1349,
+      "time_ms": 0.311
+    },
+    {
+      "events": 1601,
+      "time_ms": 0.365
+    },
+    {
+      "events": 1849,
+      "time_ms": 0.387
+    }
+  ],
+  "determinism_ok": true
+}
