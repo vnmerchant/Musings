@@ -1,0 +1,48 @@
+{
+  "constant": {
+    "compression_ratio": 643.77,
+    "choices": {
+      "RLE": 20
+    },
+    "avg_bits_per_value": 0.1
+  },
+  "linear": {
+    "compression_ratio": 10.9,
+    "choices": {
+      "DELTA": 20
+    },
+    "avg_bits_per_value": 5.87
+  },
+  "low_cardinality": {
+    "compression_ratio": 19.0,
+    "choices": {
+      "DICT": 20
+    },
+    "avg_bits_per_value": 3.37
+  },
+  "random_small": {
+    "compression_ratio": 9.27,
+    "choices": {
+      "DELTA": 20
+    },
+    "avg_bits_per_value": 6.9
+  },
+  "random_large": {
+    "compression_ratio": 2.07,
+    "choices": {
+      "DELTA": 20
+    },
+    "avg_bits_per_value": 30.89
+  },
+  "mixed": {
+    "compression_ratio": 42.84,
+    "choices": {
+      "DELTA": 20
+    },
+    "avg_bits_per_value": 1.49
+  },
+  "meta": {
+    "elapsed_sec": 0.034,
+    "block_size": 256
+  }
+}
