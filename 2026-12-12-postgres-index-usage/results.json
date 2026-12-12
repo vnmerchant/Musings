@@ -1,0 +1,13 @@
+{
+  "n_rows": 100000,
+  "matching_rows": 100,
+  "seq_scan_ms": 9.279,
+  "index_scan_ms": 0.09,
+  "speedup_x": 103.7,
+  "real_world_reference": {
+    "seq_ms": 287899,
+    "index_ms": 5.8,
+    "speedup_approx": 50000,
+    "source": "https://x.com/_dylanga/status/2114459332788080806 image"
+  }
+}
