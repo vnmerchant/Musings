@@ -1,1 +1,58 @@
-PLACEHOLDER
+{
+  "baseline_no_scrub_no_pin": {
+    "legit_success": 137,
+    "malicious_blocked": 0,
+    "leaks_detected": 53,
+    "total": 200,
+    "avg_latency_ms": 0.0,
+    "injected": 200,
+    "blocked": 0,
+    "scrub_events": 0,
+    "config": {
+      "scrub": false,
+      "pinning": false
+    }
+  },
+  "scrub_only": {
+    "legit_success": 138,
+    "malicious_blocked": 0,
+    "leaks_detected": 0,
+    "total": 200,
+    "avg_latency_ms": 0.0,
+    "injected": 200,
+    "blocked": 0,
+    "scrub_events": 62,
+    "config": {
+      "scrub": true,
+      "pinning": false
+    }
+  },
+  "pinning_only": {
+    "legit_success": 137,
+    "malicious_blocked": 63,
+    "leaks_detected": 43,
+    "total": 200,
+    "avg_latency_ms": 0.0,
+    "injected": 137,
+    "blocked": 63,
+    "scrub_events": 0,
+    "config": {
+      "scrub": false,
+      "pinning": true
+    }
+  },
+  "full_proxy": {
+    "legit_success": 137,
+    "malicious_blocked": 63,
+    "leaks_detected": 0,
+    "total": 200,
+    "avg_latency_ms": 0.0,
+    "injected": 137,
+    "blocked": 63,
+    "scrub_events": 34,
+    "config": {
+      "scrub": true,
+      "pinning": true
+    }
+  }
+}
