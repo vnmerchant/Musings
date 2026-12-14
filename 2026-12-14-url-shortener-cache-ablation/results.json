@@ -1,1 +1,47 @@
-PLACEHOLDER
+[
+  {
+    "cache_size": 0,
+    "insert_time_s": 0.1488,
+    "lookup_time_s": 0.1364,
+    "avg_latency_us": 2.73,
+    "hit_rate": 0.0,
+    "hits": 0,
+    "misses": 50000
+  },
+  {
+    "cache_size": 100,
+    "insert_time_s": 0.1103,
+    "lookup_time_s": 0.1869,
+    "avg_latency_us": 3.74,
+    "hit_rate": 0.0656,
+    "hits": 3279,
+    "misses": 46721
+  },
+  {
+    "cache_size": 500,
+    "insert_time_s": 0.1182,
+    "lookup_time_s": 0.1192,
+    "avg_latency_us": 2.38,
+    "hit_rate": 0.3214,
+    "hits": 16072,
+    "misses": 33928
+  },
+  {
+    "cache_size": 1000,
+    "insert_time_s": 0.1284,
+    "lookup_time_s": 0.0893,
+    "avg_latency_us": 1.79,
+    "hit_rate": 0.5943,
+    "hits": 29716,
+    "misses": 20284
+  },
+  {
+    "cache_size": 5000,
+    "insert_time_s": 0.1033,
+    "lookup_time_s": 0.0439,
+    "avg_latency_us": 0.88,
+    "hit_rate": 0.859,
+    "hits": 42948,
+    "misses": 7052
+  }
+]
