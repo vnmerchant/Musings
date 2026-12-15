@@ -1,0 +1,26 @@
+{
+  "description": "Toy linear projection + probe on synthetic 4-cluster data. KDE and KoLeo approximations encourage embedding spreading.",
+  "note": "Simplified gradients; not the exact DINOv2 implementations. For illustration of diversity effects.",
+  "results": {
+    "none": {
+      "acc": 1.0,
+      "diversity_min_dist": 0.3116486314046639,
+      "reg_type": "none"
+    },
+    "koleo": {
+      "acc": 1.0,
+      "diversity_min_dist": 0.1747695143072195,
+      "reg_type": "koleo"
+    },
+    "kde": {
+      "acc": 0.59,
+      "diversity_min_dist": 0.08954982115105375,
+      "reg_type": "kde"
+    }
+  },
+  "sources": [
+    "https://sophont.med/blog/openmidnight",
+    "https://arxiv.org/abs/2504.05186",
+    "https://arxiv.org/abs/2611.00064"
+  ]
+}
