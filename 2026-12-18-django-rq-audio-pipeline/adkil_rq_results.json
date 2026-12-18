@@ -1,0 +1,29 @@
+{
+  "n_jobs": 50,
+  "results": {
+    "sync": {
+      "time_s": 0.186,
+      "throughput_jobs_per_s": 268.84
+    },
+    "workers_1": {
+      "time_s": 0.195,
+      "throughput_jobs_per_s": 256.34,
+      "speedup_vs_sync": 0.95
+    },
+    "workers_2": {
+      "time_s": 0.1,
+      "throughput_jobs_per_s": 498.35,
+      "speedup_vs_sync": 1.85
+    },
+    "workers_4": {
+      "time_s": 0.051,
+      "throughput_jobs_per_s": 976.45,
+      "speedup_vs_sync": 3.63
+    },
+    "workers_8": {
+      "time_s": 0.03,
+      "throughput_jobs_per_s": 1685.04,
+      "speedup_vs_sync": 6.27
+    }
+  }
+}
