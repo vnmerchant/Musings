@@ -1,0 +1,59 @@
+{
+  "simulation": {
+    "n_rooms": 20,
+    "clients_per_room": 5,
+    "updates_per_client": 40,
+    "total_unique_ops": 4000,
+    "stats": {
+      "rooms_spawned": 20,
+      "updates_merged": 4000,
+      "rooms_cleaned": 0
+    },
+    "elapsed_ms": 22.12,
+    "active_rooms_after_cleanup": 20
+  },
+  "scaling_times_ms": [
+    [
+      5,
+      0.4790499999955955
+    ],
+    [
+      10,
+      1.207593000003726
+    ],
+    [
+      20,
+      1.7318160000030502
+    ],
+    [
+      40,
+      6.084384999994086
+    ],
+    [
+      80,
+      14.039140000008388
+    ]
+  ],
+  "scaling_merges": [
+    [
+      5,
+      400
+    ],
+    [
+      10,
+      800
+    ],
+    [
+      20,
+      1600
+    ],
+    [
+      40,
+      3200
+    ],
+    [
+      80,
+      6400
+    ]
+  ]
+}
